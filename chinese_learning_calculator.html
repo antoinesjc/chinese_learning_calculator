@@ -276,7 +276,7 @@
       <div id="tips"></div>
       <div class="club">
         <span id="clubText"><b>Ready to speak?</b> Weekly small-group sessions in the Mandarin Zest Club.</span>
-        <a class="btn green" href="https://www.mandarinzest.com/mandarin-zest-club" target="_blank" rel="noopener">See the Club ↗</a>
+        <a class="btn green" href="https://app.mandarinzest.com" target="_blank" rel="noopener">Try the app free ↗</a>
       </div>
     </div>
   </section>
@@ -551,8 +551,8 @@ function renderTips(f, hrs, now, goal) {
   t.push(["🗣️", now >= 2 || f.home ? "Speak every week." : "Speak from HSK 2.", "Real conversations show gaps solo study never will."]);
   $("tips").innerHTML = t.slice(0, 4).map(x => `<div class="tip"><span>${x[0]}</span><span><b>${x[1]}</b> ${x[2]}</span></div>`).join("");
   $("clubText").innerHTML = f.speak
-    ? "<b>Speaking is your goal?</b> Practise every week in small groups in the Mandarin Zest Club."
-    : "<b>Ready to speak?</b> Weekly small-group sessions in the Mandarin Zest Club.";
+    ? "<b>Speaking is your goal?</b> Learn in the Mandarin Zest app, then speak every week in small groups with the Club. 7 days free, no card."
+    : "<b>Want a head start?</b> Flashcards, every HSK word and graded readers in the Mandarin Zest app, plus live sessions with the Club. 7 days free, no card.";
 }
 function renderBottom(f, now, goal) {
   const next = Math.min(7, Math.max(1, now + 1));
